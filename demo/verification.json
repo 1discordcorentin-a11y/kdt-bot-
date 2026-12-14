@@ -1,0 +1,49 @@
+{
+  "platform": "Windows x64, MSVC 14.44, Win32 + DX11, Dear ImGui 1.91.9b",
+  "demo_build": "passed",
+  "interaction": {
+    "passed": true,
+    "checks": 31
+  },
+  "rendered_views": 16,
+  "whole_reference_comparisons": 14,
+  "critical_detail_comparisons": 5,
+  "font_icon_fidelity": "approximate - see demo/fidelity/fidelity-record.json",
+  "visual_target_achieved": false,
+  "comparison_summary": "demo/fidelity/final-comparison/summary.json",
+  "executable_sha256": "ca1bacefdcc3e6ab72a7240516ce10f8f1dcf8c6d28a6d6e6431cc1841734a1a",
+  "previous_helper_suite": {
+    "tests": 5,
+    "passed": 5,
+    "note": "Not rerun for these UI-only changes; helper code unchanged."
+  },
+  "native_window": {
+    "passed": true,
+    "checks": {
+      "single_surface_no_nonclient_frame": true,
+      "no_standard_caption": true,
+      "logo_area_drags_native_window": true,
+      "tabs_remain_client_controls": true,
+      "caption_buttons_remain_client_controls": true,
+      "left_edge_resizes": true,
+      "bottom_right_resizes": true,
+      "native_rounded_corner": true,
+      "native_move_and_resize": true,
+      "native_minimize": true,
+      "native_restore": true,
+      "native_maximize": true,
+      "native_close": true
+    }
+  },
+  "rendered_toggle_animation": "Three different intermediate rendered states verified",
+  "new_behavior": [
+    "Borderless native panel with matching rounded window region",
+    "Logo-area native dragging, edge/corner resizing, maximize/restore, own close/minimize buttons",
+    "Eased navigation, hover/press feedback, animated toggles and slider thumbs",
+    "Content slide transitions and popup fades",
+    "Local key-binding capture with Escape cancellation",
+    "Local event list add/remove, deduplication, selection and filtering",
+    "Keyboard and wheel slider input, keyboard focus indicators",
+    "Action feedback toasts, editor reset and sample/clear tools"
+  ]
+}

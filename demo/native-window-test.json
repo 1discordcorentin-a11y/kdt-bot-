@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": {
+    "single_surface_no_nonclient_frame": true,
+    "no_standard_caption": true,
+    "logo_area_drags_native_window": true,
+    "tabs_remain_client_controls": true,
+    "caption_buttons_remain_client_controls": true,
+    "left_edge_resizes": true,
+    "bottom_right_resizes": true,
+    "native_rounded_corner": true,
+    "native_move_and_resize": true,
+    "native_minimize": true,
+    "native_restore": true,
+    "native_maximize": true,
+    "native_close": true
+  }
+}

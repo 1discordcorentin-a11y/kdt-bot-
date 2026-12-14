@@ -1,0 +1,10 @@
+*.obj
+*.pdb
+*.ilk
+__pycache__/
+demo/vendor/imgui.zip
+demo/build-local.cmd
+demo/captures/rendered/*.bmp
+validation-project/
+
+interaction-captures/*.bmp

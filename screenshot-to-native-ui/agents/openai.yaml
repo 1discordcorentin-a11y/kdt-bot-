@@ -1,0 +1,4 @@
+interface:
+  display_name: "Screenshot to Native UI"
+  short_description: "Recreate screenshots as working native interfaces"
+  default_prompt: "Use $screenshot-to-native-ui to recreate this screenshot in C++ Dear ImGui with a standalone UI-only executable."

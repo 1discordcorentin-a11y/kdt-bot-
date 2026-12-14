@@ -1,0 +1,99 @@
+{
+  "width": 1172,
+  "height": 770,
+  "dominant_colors": [
+    {
+      "hex": "#0a0a0a",
+      "fraction": 0.15629069010416666
+    },
+    {
+      "hex": "#151515",
+      "fraction": 0.10239374069940477
+    },
+    {
+      "hex": "#060606",
+      "fraction": 0.09372674851190477
+    },
+    {
+      "hex": "#0f0e0e",
+      "fraction": 0.09016927083333333
+    },
+    {
+      "hex": "#0d0c0c",
+      "fraction": 0.08872767857142858
+    },
+    {
+      "hex": "#46272d",
+      "fraction": 0.08546084449404762
+    },
+    {
+      "hex": "#1b1a1a",
+      "fraction": 0.07930501302083333
+    },
+    {
+      "hex": "#131414",
+      "fraction": 0.0780668712797619
+    },
+    {
+      "hex": "#331e22",
+      "fraction": 0.07130650111607142
+    },
+    {
+      "hex": "#131010",
+      "fraction": 0.06397646949404762
+    },
+    {
+      "hex": "#191516",
+      "fraction": 0.057797386532738096
+    },
+    {
+      "hex": "#595057",
+      "fraction": 0.032778785342261904
+    }
+  ],
+  "vertical_edge_candidates": [
+    8,
+    7,
+    748,
+    1141,
+    341,
+    343,
+    1142,
+    353,
+    783,
+    9,
+    751,
+    761,
+    340,
+    763,
+    373,
+    750,
+    781,
+    1121,
+    375,
+    721
+  ],
+  "horizontal_edge_candidates": [
+    254,
+    616,
+    495,
+    496,
+    133,
+    30,
+    9,
+    77,
+    607,
+    245,
+    10,
+    134,
+    751,
+    486,
+    255,
+    375,
+    617,
+    124,
+    244,
+    487
+  ],
+  "limitations": "No OCR, automatic bounding boxes, font identification, or semantic recognition. Edge candidates are boundaries between adjacent pixels."
+}

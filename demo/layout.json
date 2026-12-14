@@ -1,0 +1,88 @@
+{
+  "window": {
+    "width": 1136,
+    "height": 740,
+    "background": "#0a0a0b"
+  },
+  "elements": [
+    {
+      "id": "sidebar",
+      "type": "navigation",
+      "bounds": [
+        0,
+        0,
+        264,
+        740
+      ],
+      "confidence": 0.95,
+      "style": {
+        "gradient": "top-left burgundy glow"
+      },
+      "children": [
+        {
+          "id": "basic-advanced",
+          "type": "segmented-control",
+          "bounds": [
+            20,
+            653,
+            220,
+            65
+          ],
+          "confidence": 0.9,
+          "interaction": {
+            "behavior": "switch navigation modes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tabs",
+      "type": "tabs",
+      "bounds": [
+        286,
+        22,
+        828,
+        46
+      ],
+      "confidence": 0.9,
+      "interaction": {
+        "behavior": "switch subpages"
+      }
+    },
+    {
+      "id": "player-globals",
+      "type": "card",
+      "bounds": [
+        276,
+        108,
+        404,
+        420
+      ],
+      "confidence": 0.85,
+      "font": {
+        "family": "Arial Bold",
+        "size": 18.4,
+        "source": "Windows arialbd.ttf",
+        "confidence": 0.7
+      },
+      "uncertainty": "Font family and icon assets inferred; originals unavailable. Dimensions normalized from screenshots.",
+      "children": [
+        {
+          "id": "godmode",
+          "type": "toggle",
+          "text": "Godmode",
+          "bounds": [
+            304,
+            164,
+            362,
+            28
+          ],
+          "confidence": 0.9,
+          "interaction": {
+            "behavior": "local bool only"
+          }
+        }
+      ]
+    }
+  ]
+}
