@@ -1,0 +1,26 @@
+{
+  "reference": "C:\\Users\\FA\\Documents\\ChatGPT\\ui skill\\demo\\captures\\codex-clipboard-e57fc329-f036-4f5d-a8fc-21d68a36f779.png",
+  "rendered": "C:\\Users\\FA\\Documents\\ChatGPT\\ui skill\\demo\\fidelity\\final\\03-vehicle.png",
+  "reference_crop_ltrb": [
+    39,
+    37,
+    1173,
+    774
+  ],
+  "rendered_original_size": [
+    1136,
+    740
+  ],
+  "comparison_size": [
+    1134,
+    737
+  ],
+  "resize_rendered": true,
+  "ssim": 0.8227960033747784,
+  "rgb_mae_normalized": 0.035691357133167685,
+  "rgb_rmse_normalized": 0.0987305580542632,
+  "edge_mae_normalized": 0.01576736562591601,
+  "dhash_similarity": 0.671875,
+  "ssim_method": "Mean of non-overlapping 8x8 grayscale windows, population variance, C1=6.5025 C2=58.5225; not interchangeable with Gaussian SSIM.",
+  "limitations": "Dark empty areas can inflate whole-window scores. Typography, semantic correctness, and component alignment require visual review."
+}

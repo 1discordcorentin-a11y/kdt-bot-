@@ -1,0 +1,26 @@
+{
+  "reference": "C:\\Users\\FA\\Documents\\ChatGPT\\ui skill\\demo\\captures\\codex-clipboard-8ee0fbbc-1ce3-4b27-8af2-441d50cd6f88.png",
+  "rendered": "C:\\Users\\FA\\Documents\\ChatGPT\\ui skill\\demo\\fidelity\\final\\12-dumper.png",
+  "reference_crop_ltrb": [
+    14,
+    12,
+    1148,
+    754
+  ],
+  "rendered_original_size": [
+    1136,
+    740
+  ],
+  "comparison_size": [
+    1134,
+    742
+  ],
+  "resize_rendered": true,
+  "ssim": 0.8913798465906305,
+  "rgb_mae_normalized": 0.023674948665699684,
+  "rgb_rmse_normalized": 0.044086812538303585,
+  "edge_mae_normalized": 0.010421070361524532,
+  "dhash_similarity": 0.84375,
+  "ssim_method": "Mean of non-overlapping 8x8 grayscale windows, population variance, C1=6.5025 C2=58.5225; not interchangeable with Gaussian SSIM.",
+  "limitations": "Dark empty areas can inflate whole-window scores. Typography, semantic correctness, and component alignment require visual review."
+}

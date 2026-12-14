@@ -1,0 +1,26 @@
+{
+  "reference": "C:\\Users\\FA\\Documents\\ChatGPT\\ui skill\\demo\\captures\\codex-clipboard-c308e190-53c7-4f6b-8901-292c2a9c7d51.png",
+  "rendered": "C:\\Users\\FA\\Documents\\ChatGPT\\ui skill\\demo\\fidelity\\final\\02-weapons.png",
+  "reference_crop_ltrb": [
+    52,
+    113,
+    924,
+    691
+  ],
+  "rendered_original_size": [
+    1136,
+    740
+  ],
+  "comparison_size": [
+    872,
+    578
+  ],
+  "resize_rendered": true,
+  "ssim": 0.8555956354784165,
+  "rgb_mae_normalized": 0.036274670603879566,
+  "rgb_rmse_normalized": 0.06653502261554367,
+  "edge_mae_normalized": 0.015552447447980176,
+  "dhash_similarity": 0.671875,
+  "ssim_method": "Mean of non-overlapping 8x8 grayscale windows, population variance, C1=6.5025 C2=58.5225; not interchangeable with Gaussian SSIM.",
+  "limitations": "Dark empty areas can inflate whole-window scores. Typography, semantic correctness, and component alignment require visual review."
+}

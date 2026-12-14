@@ -1,0 +1,238 @@
+{
+  "whole_windows": [
+    {
+      "scene": "04-aimbot",
+      "reference_crop_ltrb": [
+        114,
+        130,
+        1010,
+        721
+      ],
+      "ssim": 0.7406399188534503,
+      "rgb_mae": 0.04941171335990685
+    },
+    {
+      "scene": "05-visuals-local",
+      "reference_crop_ltrb": [
+        74,
+        113,
+        969,
+        704
+      ],
+      "ssim": 0.8276959684962986,
+      "rgb_mae": 0.039284299855236564
+    },
+    {
+      "scene": "02-weapons",
+      "reference_crop_ltrb": [
+        52,
+        113,
+        924,
+        691
+      ],
+      "ssim": 0.8555956354784165,
+      "rgb_mae": 0.036274670603879566
+    },
+    {
+      "scene": "01-player",
+      "reference_crop_ltrb": [
+        87,
+        119,
+        979,
+        709
+      ],
+      "ssim": 0.8234385593199532,
+      "rgb_mae": 0.04125961179739308
+    },
+    {
+      "scene": "03-vehicle",
+      "reference_crop_ltrb": [
+        39,
+        37,
+        1173,
+        774
+      ],
+      "ssim": 0.8227960033747784,
+      "rgb_mae": 0.035691357133167685
+    },
+    {
+      "scene": "06-visuals-players",
+      "reference_crop_ltrb": [
+        70,
+        27,
+        1675,
+        760
+      ],
+      "ssim": 0.7819266356405417,
+      "rgb_mae": 0.033137762959929616
+    },
+    {
+      "scene": "09-community",
+      "reference_crop_ltrb": [
+        3,
+        4,
+        1136,
+        746
+      ],
+      "ssim": 0.7642091150314034,
+      "rgb_mae": 0.03807538036280642
+    },
+    {
+      "scene": "10-settings-basic",
+      "reference_crop_ltrb": [
+        22,
+        33,
+        1157,
+        775
+      ],
+      "ssim": 0.8455430145479702,
+      "rgb_mae": 0.02552607599990097
+    },
+    {
+      "scene": "11-executor",
+      "reference_crop_ltrb": [
+        8,
+        21,
+        1143,
+        764
+      ],
+      "ssim": 0.903781996085521,
+      "rgb_mae": 0.023085537284384464
+    },
+    {
+      "scene": "12-dumper",
+      "reference_crop_ltrb": [
+        14,
+        12,
+        1148,
+        754
+      ],
+      "ssim": 0.8913798465906305,
+      "rgb_mae": 0.023674948665699684
+    },
+    {
+      "scene": "13-triggers",
+      "reference_crop_ltrb": [
+        45,
+        27,
+        1179,
+        770
+      ],
+      "ssim": 0.8738293353879527,
+      "rgb_mae": 0.02109773562871027
+    },
+    {
+      "scene": "14-event-logger",
+      "reference_crop_ltrb": [
+        0,
+        29,
+        1131,
+        773
+      ],
+      "ssim": 0.8661972263865166,
+      "rgb_mae": 0.0226801682520455
+    },
+    {
+      "scene": "15-event-blocker",
+      "reference_crop_ltrb": [
+        8,
+        14,
+        1143,
+        756
+      ],
+      "ssim": 0.8608399370984277,
+      "rgb_mae": 0.02176908066859027
+    },
+    {
+      "scene": "16-settings-advanced",
+      "reference_crop_ltrb": [
+        8,
+        10,
+        1142,
+        753
+      ],
+      "ssim": 0.83651668597559,
+      "rgb_mae": 0.025482187513580005
+    }
+  ],
+  "settings_detail_regions": [
+    {
+      "region": "heading",
+      "bounds_ltrb": [
+        298,
+        99,
+        510,
+        141
+      ],
+      "reference_normalization": "Crop [8,10,1142,753] then LANCZOS to 1136x740",
+      "before_ssim": 0.6716435646202081,
+      "final_ssim": 0.8096806771902652,
+      "before_rgb_mae": 0.07238327196706773,
+      "final_rgb_mae": 0.04749132357345454
+    },
+    {
+      "region": "navigation",
+      "bounds_ltrb": [
+        30,
+        126,
+        248,
+        334
+      ],
+      "reference_normalization": "Crop [8,10,1142,753] then LANCZOS to 1136x740",
+      "before_ssim": 0.8194222854616883,
+      "final_ssim": 0.8827386978971374,
+      "before_rgb_mae": 0.049013986328476346,
+      "final_rgb_mae": 0.029380572506584376
+    },
+    {
+      "region": "logo",
+      "bounds_ltrb": [
+        107,
+        35,
+        160,
+        87
+      ],
+      "reference_normalization": "Crop [8,10,1142,753] then LANCZOS to 1136x740",
+      "before_ssim": 0.39006911507944503,
+      "final_ssim": 0.8151438709987517,
+      "before_rgb_mae": 0.1688551182446854,
+      "final_rgb_mae": 0.05926226320232979
+    },
+    {
+      "region": "toggle-and-label",
+      "bounds_ltrb": [
+        299,
+        150,
+        668,
+        185
+      ],
+      "reference_normalization": "Crop [8,10,1142,753] then LANCZOS to 1136x740",
+      "before_ssim": 0.8966048412994104,
+      "final_ssim": 0.8944559084852196,
+      "before_rgb_mae": 0.034337030205035944,
+      "final_rgb_mae": 0.034776302571615826
+    },
+    {
+      "region": "key-badge",
+      "bounds_ltrb": [
+        575,
+        270,
+        667,
+        301
+      ],
+      "reference_normalization": "Crop [8,10,1142,753] then LANCZOS to 1136x740",
+      "before_ssim": 0.5681930188411131,
+      "final_ssim": 0.7406235673930732,
+      "before_rgb_mae": 0.05404577913446819,
+      "final_rgb_mae": 0.03732731989476482
+    }
+  ],
+  "target": 0.98,
+  "target_achieved": false,
+  "notes": [
+    "All source window crops are manually estimated from the supplied images.",
+    "Only reference alignment is normalized for the detail checks; no blur is applied to renders.",
+    "Metrics do not establish exact original font or icon identity.",
+    "Dark backgrounds and compressed references limit interpretation of whole-window SSIM."
+  ]
+}
